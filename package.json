@@ -96,7 +96,7 @@
   },
   "dependencies": {
     "@lifeomic/axios-fetch": "^3.0.0",
-    "amazon-cognito-identity-js": "^6.1.2",
+    "amazon-cognito-identity-js": "^10.0.1",
     "aws-sdk": "^2.1189.0",
     "axios": "^1.1.2",
     "commander": "^15.0.0",
